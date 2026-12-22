@@ -79,7 +79,7 @@
     <main>
         <h2>Privacy Policy for Rush Racer</h2>
         
-        <p><em>Last Updated: November 7, 2026</em></p>
+        <p><em>Last Updated: December 20, 2026</em></p>
         
         <h3>1. Introduction</h3>
         
@@ -122,10 +122,14 @@
           <li><strong>Diagnostics:</strong> Crash logs, error reports, performance data, and other diagnostics used to maintain and improve stability.</li>
         </ul>
 
-        <h4>c. Unity Gaming Services Data</h4>
+        <h4>c. Game Services and Account Data</h4>
 
-        <p>We use Unity Gaming Services to operate game features including player authentication, cloud saves, analytics, diagnostics, remote configuration, cloud code, push notifications, cloud content delivery, and purchase-related backend functionality. Unity Gaming Services may process player identifiers, authentication data, gameplay progress, device and app information, analytics events, diagnostics and crash data, purchase-related events, device tokens needed to send push notifications, remote configuration data, and content delivery request metadata.</p>
-        
+        <p>Newer versions use Firebase Authentication and Cloud Firestore to authenticate players and store account progress, linked identities, purchases and competition data. Firebase Analytics measures gameplay and app events where permitted. Crashlytics processes crash diagnostics and installation identifiers. Firebase Cloud Messaging processes device registration tokens for notifications when enabled. Google Cloud services may process request logs, backups and analytics exports in BigQuery. Store purchase verification may involve order identifiers, product information and purchase tokens.</p>
+
+        <p>Older versions may use Unity Gaming Services for authentication, cloud saves, analytics, diagnostics, remote configuration, cloud code, push notifications, content delivery and purchase-related functions. Data processed depends on the version and features used.</p>
+
+        <p>Datadog may process app performance, errors, session activity and device information for real user monitoring and product analytics when enabled and permitted. Meta app events may be used for campaign attribution and measurement where permitted. Attribution is separate from participation in the Meta Audience Network for ad delivery.</p>
+
         <h4>d. Advertising, Attribution, and Measurement Data</h4>
         
         <p>If ads, ad mediation, attribution, or measurement are enabled, we and our partners may collect and process:</p>
@@ -144,17 +148,18 @@
         <p>The Game may use:</p>
         
         <ul>
-          <li><strong>Unity LevelPlay / ironSource</strong> for ad mediation, waterfall or bidding management, ad delivery controls, reporting, fraud prevention, and service improvement.</li>
+          <li><strong>Unity LevelPlay / ironSource</strong> in older versions for ad mediation, waterfall or bidding management, ad delivery controls, reporting, fraud prevention, and service improvement.</li>
           <li><strong>Google AdMob / Google Mobile Ads</strong> for ad serving, mediation demand, ad personalization where permitted, ad measurement, reporting, and fraud prevention.</li>
-          <li><strong>Unity Ads</strong> for ad serving, rewarded ads, ad personalization where permitted, ad measurement, reporting, and fraud prevention.</li>
+          <li><strong>Unity Ads</strong> where available for ad serving, rewarded ads, ad personalization where permitted, ad measurement, reporting, and fraud prevention.</li>
           <li><strong>Meta Audience Network</strong> for ad serving, demand, ad personalization where permitted, reporting, attribution, measurement, and fraud prevention.</li>
           <li><strong>Pangle</strong> for ad serving, demand, ad personalization where permitted, reporting, attribution, measurement, and fraud prevention.</li>
+          <li><strong>LoopMe</strong> where enabled as an advertising partner for Chartboost, subject to applicable privacy choices.</li>
           <li><strong>Chartboost</strong> for ad serving, demand, ad personalization where permitted, reporting, attribution, measurement, and fraud prevention.</li>
           <li><strong>InMobi</strong> for ad serving, demand, ad personalization where permitted, reporting, attribution, measurement, and fraud prevention.</li>
           <li><strong>Liftoff (Vungle)</strong> for ad serving, demand, ad personalization where permitted, reporting, attribution, measurement, and fraud prevention.</li>
           <li><strong>Mintegral</strong> for ad serving, demand, ad personalization where permitted, reporting, attribution, measurement, and fraud prevention.</li>
           <li><strong>AppLovin</strong> if enabled in our mediation settings, for ad serving, demand, ad personalization where permitted, ad measurement, reporting, fraud prevention, and service improvement. For more information about AppLovin's collection and use of information, visit: <a href="https://www.legal.applovin.com/privacy/" rel="noopener noreferrer">https://www.legal.applovin.com/privacy/</a></li>
-          <li><strong>Tenjin</strong> for mobile measurement partner services, attribution, campaign analytics, impression-level ad revenue reporting, purchase-related measurement, analytics, and fraud prevention.</li>
+          <li><strong>Tenjin</strong> in older versions for mobile measurement partner services, attribution, campaign analytics, impression-level ad revenue reporting, purchase-related measurement, analytics, and fraud prevention.</li>
           <li><strong>Open Measurement SDK and third-party measurement partners</strong> for ad viewability, verification, fraud prevention, and measurement services.</li>
         </ul>
         
@@ -167,14 +172,16 @@
         <ul>
           <li>To operate the Game and provide gameplay, progress saving, account linking, rewards, purchases, and support.</li>
           <li>To store, sync, and restore player progress and settings.</li>
-          <li>To provide player authentication, cloud saves, remote configuration, cloud code, push notifications, cloud content delivery, and purchase-related backend functionality through Unity Gaming Services.</li>
+          <li>To provide player authentication, cloud saves, remote configuration, cloud code, push notifications, cloud content delivery, and purchase-related backend functionality through Firebase and Google Cloud, or through Unity Gaming Services in older versions.</li>
           <li>To monitor performance, diagnose crashes, fix bugs, and improve stability.</li>
           <li>To understand how players use the Game and improve content, balance, features, and user experience.</li>
           <li>To provide advertising, rewarded advertising, ad personalization where permitted, ad mediation, ad measurement, attribution, campaign analytics, fraud prevention, and reporting.</li>
-          <li>To process consent, opt-out, age, privacy, and platform signals and pass those signals to partners where required.</li>
+          <li>To honor consent, opt-out, age, privacy, and platform signals and pass those signals to partners where required.</li>
           <li>To enforce our terms, protect users and services, prevent abuse, and comply with legal obligations.</li>
         </ul>
         
+        <p>Optional tracking and personalized ads depend on your choices, applicable regional consent requirements and platform permissions, including Apple’s App Tracking Transparency where applicable. Settings let you change tracking and personalized advertising preferences. Notifications have a separate device permission. Refusing optional measurement does not prevent ordinary play or account access.</p>
+
         <h3>6. Legal Bases for Processing</h3>
         
         <p>For users in the European Union, United Kingdom, EFTA/EEA, and similar jurisdictions, our legal bases for processing may include:</p>
@@ -205,13 +212,15 @@
         
         <p>Opting out of personalized advertising does not necessarily remove all ads. You may still receive contextual ads, frequency-capped ads, or ads needed to support rewarded ad features.</p>
         
+        <p>Account data may be processed in the locations used by our service providers, including outside your country. Where required, applicable transfer safeguards apply. Active account data is retained while needed to provide the account. Backups, diagnostics and analytics have separate retention periods. Identifiable data is deleted or anonymized when no longer needed, subject to justified legal, security and transaction retention.</p>
+
         <h3>8. Sharing and Disclosure</h3>
         
         <p>We may disclose or make available information to:</p>
         
         <ul>
-          <li>Service providers and processors that help operate the Game, including Unity Gaming Services for player authentication, cloud saves, analytics, diagnostics, remote configuration, cloud code, push notifications, cloud content delivery, purchase-related backend functionality, support, security, and infrastructure.</li>
-          <li>Advertising networks, mediation platforms, demand partners, attribution providers, analytics providers, and measurement partners, including Unity LevelPlay / ironSource, Google AdMob, Unity Ads, Meta Audience Network, Pangle, Chartboost, InMobi, Liftoff (Vungle), Mintegral, AppLovin if enabled, Tenjin, and Open Measurement partners.</li>
+          <li>Service providers and processors that help operate the Game, including Firebase and Google Cloud for authentication, storage, diagnostics, messaging and analytics, Datadog for performance monitoring, and legacy Unity Gaming Services for player authentication, cloud saves, analytics, diagnostics, remote configuration, cloud code, push notifications, cloud content delivery, purchase-related backend functionality, support, security, and infrastructure.</li>
+          <li>Advertising networks, mediation platforms, demand partners, attribution providers, analytics providers, and measurement partners, including Unity LevelPlay / ironSource, Google AdMob, Unity Ads, Meta Audience Network, Pangle, Chartboost, LoopMe, InMobi, Liftoff (Vungle), Mintegral, AppLovin if enabled, Tenjin, and Open Measurement partners. Meta app events may also support attribution separately from ad delivery.</li>
           <li>Platform services such as Apple Game Center, Apple App Store, Google Play, Google Play Games, and payment processors, when needed for platform functionality, purchases, account linking, or compliance.</li>
           <li>Public authorities, regulators, courts, law enforcement, or other parties when required by law or valid legal process.</li>
           <li>Successors or affiliates in connection with a merger, acquisition, financing, reorganization, or sale of assets.</li>
@@ -258,7 +267,7 @@
         
         <h3>14. Third-Party Links and Policies</h3>
         
-        <p>The Game, app stores, ads, or support materials may link to third-party websites, SDK policies, app store pages, or services. Their privacy practices are governed by their own policies. We encourage you to review the privacy policies of Unity, ironSource, Google, Meta, Pangle, Chartboost, InMobi, Liftoff, Mintegral, AppLovin, Tenjin, Apple, and other partners that may appear in or process data through the Game.</p>
+        <p>The Game, app stores, ads, or support materials may link to third-party websites, SDK policies, app store pages, or services. Their privacy practices are governed by their own policies. We encourage you to review the privacy policies of Unity, ironSource, Google, Meta, Pangle, Chartboost, LoopMe, InMobi, Liftoff, Mintegral, AppLovin, Tenjin, Apple, Firebase, Google Cloud, Datadog, and other partners that may appear in or process data through the Game.</p>
         
         <h3>15. Updates to This Privacy Policy</h3>
         
