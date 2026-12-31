@@ -62,6 +62,18 @@
             color: #f5bf00;
             font-weight: bold;
         }
+        .store-links > a[href$=".html"] {
+            color: #8a6a00;
+            display: inline-block;
+            line-height: 1.75;
+            margin-block: 0;
+        }
+        @media (max-width: 440px) {
+            .store-links > a[href$=".html"] {
+                font-size: clamp(0.8125rem, 4vw, 1rem);
+                margin: 0 2px;
+            }
+        }
         .store-links a:hover {
             text-decoration: underline;
         }
@@ -156,6 +168,15 @@
         </div>
     </section>
     
+    <section class="game-section">
+        <h2>Wing Force: Cosmic Barrage</h2>
+        <div class="store-links">
+            <a href="WingForce/WingForcePrivacyPolicy.html" id="wing-force-privacy-policy-link">Privacy Policy</a> |
+            <a href="WingForce/terms-of-service.html" id="wing-force-terms-of-service-link">Terms of Service</a> |
+            <a href="WingForce/WingForceDataDeletion.html" id="wing-force-data-deletion-link">Data Deletion</a>
+        </div>
+    </section>
+
     <footer>
         <div class="developer-info">
             <p>Address: İstanbul, Türkiye</p>
